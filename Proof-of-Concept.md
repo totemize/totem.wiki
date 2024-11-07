@@ -13,8 +13,8 @@
     - Ability to post.
 - Expressions (possiblities) 
   - eInk screen with simple ASCII emoji output (eInk screen) 
-  - (RGB changes color based on conclusion)
-  - (Sound through a speaker)
+  - ~RGB changes color based on conclusion~
+  - ~Sound through a speaker~
 
 # Out of scope
 

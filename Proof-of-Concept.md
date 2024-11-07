@@ -16,7 +16,6 @@
   - (RGB changes color based on conclusion)
   - (Sound through a speaker)
 
-Out of scope 
+# Out of scope
+
 - NFC (onboarding) 
-  -
-- Webserver 
